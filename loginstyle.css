@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: #FFF0C4;
+    color: #3E0703;
+    font-size: 6vmin;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    height: 70vh;
+    width: 700vh;
+    align-items: center;
+    background-color: #8C1007;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+button{
+    font-size: 6vmin;
+    background-color: #660B05;
+    
+}
+.innercontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
